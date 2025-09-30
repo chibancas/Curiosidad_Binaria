@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+
+.social{
+  @apply
+  flex flex-wrap justify-center
+  gap-2.5
+  my-5
+}
+.social span{
+  @apply w-full
+}
+
+.social svg{
+  @apply lg:text-6xl
+  text-5xl
+}

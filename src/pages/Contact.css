@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+section form {
+    @apply lg:w-3/5
+    w-full
+    flex flex-row flex-wrap
+    text-3xl
+    justify-center
+    items-center
+    gap-10
+    text-center
+    rounded-3xl
+    p-5
+}
+
+section form label{
+    @apply w-2/3 flex flex-row flex-wrap justify-center
+}
+
+/* Contact.css */
+section form label:last-of-type {
+  @apply w-full
+}
+
+
+section form label input, section form label textarea{
+    @apply bg-white w-full
+    rounded-2xl
+    p-4
+    text-black
+}
+
+section form button{
+    @apply
+    text-white
+    active:scale-110 transition duration-200
+    text-3xl
+    rounded-3xl
+    p-4 border-3
+}
+
+section form p{
+    @apply w-full
+}
+
+#ok{
+    @apply
+    w-full break-words whitespace-pre-line text-green-400
+    text-3xl
+}

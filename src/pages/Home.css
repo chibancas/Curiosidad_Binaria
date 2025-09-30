@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+section aside{
+    @apply
+    lg:grid lg:grid-cols-3
+    flex flex-row flex-wrap justify-center
+    w-full
+    gap-5
+}
+
+section aside article{
+    @apply flex
+    flex-wrap flex-row rounded-3xl
+    p-5
+    lg:border-5
+    bg-gradient-to-b from-red-500 via-red-700 to-red-950
+    border-solid border-amber-500 
+}
+
+section aside article h3{
+    @apply
+    lg:text-3xl
+    text-2xl
+    text-center
+    w-full
+}
+
+section aside article p{
+    @apply
+    lg:text-2xl
+    text-xl
+    text-justify
+}

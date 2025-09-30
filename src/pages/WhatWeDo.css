@@ -1,0 +1,16 @@
+@import "tailwindcss"
+
+@keyframes bordercolor {
+  0%   { border-color: red; background-color:red; }
+  33%  { border-color: darkblue; background-color:darkblue; }
+  66%  { border-color: darkgreen; background-color:darkgreen; }
+  100% { border-color: red; background-color:red; }
+}
+
+.animate-bordercolor {
+  animation: bordercolor 5s linear infinite;
+}
+
+.icono{
+  @apply w-full
+}

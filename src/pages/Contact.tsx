@@ -14,6 +14,7 @@ const Contact = () => {
 
     try {
       const response = await fetch("https://n8n.junlab.es/webhook/cb-binaria", {
+      // const response = await fetch("https://n8n.junlab.es/webhook-test/cb-binaria", {
         method: "POST",
         body: form,
       })
@@ -58,6 +59,11 @@ const Contact = () => {
           <textarea name="mensaje" rows={5} required />
         </label>
 
+        <label className="hover:bg-red-900 hover:scale-95  transition-all duration-500 hover:outline-2 hover:outline-white hover:p-10 hover:rounded-3xl">
+          Adjuntar CV (PDF o Word):
+          <input type="file" name="cv" accept=".pdf,.docx" />
+        </label>
+
         <button type="submit">Enviar</button>
         {status && (
           <p
@@ -65,7 +71,6 @@ const Contact = () => {
             {status}
           </p>
         )}
-
       </form>
 
     </section>
